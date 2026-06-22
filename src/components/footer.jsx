@@ -1,7 +1,7 @@
 function Footer() {
   return (
-    <footer>
-      <p>© 2026 EcoConnect</p>
+    <footer className="footer">
+      <p>© 2026 EcoConnect | Community-Based Ecotourism Marketplace</p>
     </footer>
   );
 }

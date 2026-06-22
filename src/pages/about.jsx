@@ -6,10 +6,13 @@ function About() {
     <>
       <Navbar />
 
-      <main>
-        <h1>About Page</h1>
+      <main className="page">
+        <h1>About EcoConnect</h1>
+
         <p>
-          EcoConnect promotes sustainable tourism.
+          EcoConnect is a community-based ecotourism platform that helps
+          travelers discover sustainable homestays, local guides, and cultural
+          experiences while supporting rural communities.
         </p>
       </main>
 

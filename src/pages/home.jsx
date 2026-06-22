@@ -10,17 +10,22 @@ function Home() {
 
       <Hero />
 
-      <div className="card-container">
+      <section className="card-container">
         <Card
-          title="Homestays"
-          text="Book eco-friendly stays."
+          title="Eco Homestays"
+          text="Stay with local families and experience authentic village life."
         />
 
         <Card
-          title="Experiences"
-          text="Nature walks and village tours."
+          title="Nature Experiences"
+          text="Join nature walks, bird watching, trekking and farming activities."
         />
-      </div>
+
+        <Card
+          title="Local Guides"
+          text="Explore hidden destinations with experienced local guides."
+        />
+      </section>
 
       <Footer />
     </>
